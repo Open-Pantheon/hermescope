@@ -1,12 +1,12 @@
 # Gamescope for Hermes
 
 This fork of [ValveSoftware/gamescope](https://github.com/ValveSoftware/gamescope)
-provides the compositor used by [Hermes](https://github.com/MrOz59/Hermes)
+provides the compositor used by [Hermes](https://github.com/Open-Pantheon/Hermes)
 isolated streaming sessions. Each session can scan out on its own
-[Hermes-KMS](https://github.com/MrOz59/Hermes-KMS) card, render on a real GPU,
+[Hermes-KMS](https://github.com/Open-Pantheon/Hermes-KMS) card, render on a real GPU,
 and use its assigned input seat while the host desktop remains available.
 
-Development and packages live on the **[`hermes`](https://github.com/MrOz59/gamescope/tree/hermes)**
+Development and packages live on the **[`hermes`](https://github.com/Open-Pantheon/hermescope/tree/hermes)**
 branch. `master` is the upstream base. The fork keeps a small patch set:
 
 | Change | Purpose |
@@ -27,7 +27,7 @@ checks do not certify a complete DRM/input/HDR streaming session.
 
 See **[HERMES.md](HERMES.md)** for installation, patch credits, setup constraints
 and maintenance, or download the
-[`hermes-nightly` packages](https://github.com/MrOz59/gamescope/releases/tag/hermes-nightly).
+[`hermes-nightly` packages](https://github.com/Open-Pantheon/hermescope/releases/tag/hermes-nightly).
 The original Gamescope documentation follows.
 
 ---

@@ -1,12 +1,12 @@
 # Gamescope for Hermes isolated sessions.
 #
 # Builds the checkout this file lives in (branch `hermes` of
-# MrOz59/gamescope) and installs it under /usr/lib/hermes-gamescope, beside
+# Open-Pantheon/hermescope) and installs it under /usr/lib/hermes-gamescope, beside
 # the distribution's gamescope rather than over it: a Steam Deck-style
 # session or the desktop keeps the Gamescope it already uses, and Hermes
 # looks in this prefix first. build.sh holds the build every package shares.
 #
-#   git clone --recursive --branch hermes https://github.com/MrOz59/gamescope.git
+#   git clone --recursive --branch hermes https://github.com/Open-Pantheon/hermescope.git
 #   cd gamescope/packaging/hermes && makepkg -si
 
 pkgname=gamescope-hermes
@@ -14,7 +14,7 @@ pkgver=3.17.0
 pkgrel=1
 pkgdesc="Gamescope build for Hermes isolated sessions (scanout on another device, input from the session seat)"
 arch=('x86_64')
-url="https://github.com/MrOz59/gamescope"
+url="https://github.com/Open-Pantheon/hermescope"
 license=('BSD-2-Clause')
 options=('!debug')
 # Libraries are named by soname where their package provides it (makepkg pins

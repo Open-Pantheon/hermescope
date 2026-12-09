@@ -1,15 +1,15 @@
 # Gamescope for Hermes
 
-This is the `hermes` branch of MrOz59/gamescope: upstream
+This is the `hermes` branch of Open-Pantheon/hermescope: upstream
 [ValveSoftware/gamescope](https://github.com/ValveSoftware/gamescope) `master`
-plus what [Hermes](https://github.com/MrOz59/Hermes) isolated sessions need to
+plus what [Hermes](https://github.com/Open-Pantheon/Hermes) isolated sessions need to
 run a game in its own Gamescope, on its own Hermes-KMS card and seat, while the
 host's desktop stays in use.
 
 | Patch | Why |
 | --- | --- |
 | `--prefer-drm` / `GAMESCOPE_PREFER_DRM` ([#2220](https://github.com/ValveSoftware/gamescope/pull/2220), by relil) | Scan out on the session's Hermes-KMS card while rendering on the real GPU. Upstream opens the GPU it renders with, which is the host's display. |
-| libinput seat from `XDG_SEAT` (from d3adb5, [Hermes#57](https://github.com/MrOz59/Hermes/issues/57)) | seatd names every seat `seat0`, so without it the session reads the host's keyboard and mouse. |
+| libinput seat from `XDG_SEAT` (from d3adb5, [Hermes#57](https://github.com/Open-Pantheon/Hermes/issues/57)) | seatd names every seat `seat0`, so without it the session reads the host's keyboard and mouse. |
 
 ## Install
 
@@ -21,7 +21,7 @@ binary is `/usr/lib/hermes-gamescope/libexec/gamescope`; invoke the launcher so
 its helpers and WSI layer are available. Hermes' installer (`scripts/install.sh` in the
 Hermes repository) offers it. CI builds a package per distribution release,
 the same way Hermes' own packages are built, and keeps them on the rolling
-[`hermes-nightly`](https://github.com/MrOz59/gamescope/releases/tag/hermes-nightly)
+[`hermes-nightly`](https://github.com/Open-Pantheon/hermescope/releases/tag/hermes-nightly)
 release:
 
 A build runs on every push to `hermes`, can be started manually, and is
@@ -61,7 +61,7 @@ gamescope-hermes --version
 To build the Arch package yourself:
 
 ```sh
-git clone --recursive --branch hermes https://github.com/MrOz59/gamescope.git
+git clone --recursive --branch hermes https://github.com/Open-Pantheon/hermescope.git
 cd gamescope/packaging/hermes
 makepkg -si
 ```
