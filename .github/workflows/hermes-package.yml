@@ -303,7 +303,7 @@ jobs:
             printf 'Last successful publication: `%s` (%s UTC).\n\n' "$GITHUB_SHA" "$(date -u +'%Y-%m-%d %H:%M')"
             echo 'Each filename embeds its source revision. If a distribution fails its runtime validation, its last working package is retained until the next successful build.'
             echo
-            echo 'See [HERMES.md](https://github.com/MrOz59/gamescope/blob/hermes/HERMES.md) for installation instructions and compatibility.'
+            echo 'See [HERMES.md](https://github.com/Open-Pantheon/hermescope/blob/hermes/HERMES.md) for installation instructions and compatibility.'
           } > /tmp/hermes-nightly-notes.md
           gh release edit hermes-nightly --repo "$REPO" --prerelease \
             --target "$GITHUB_SHA" --title "Gamescope for Hermes (rolling nightly)" \

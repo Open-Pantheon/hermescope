@@ -26,7 +26,7 @@ Version:        ${version}
 Release:        1%{?dist}
 Summary:        Gamescope build for Hermes isolated sessions
 License:        BSD-2-Clause
-URL:            https://github.com/MrOz59/gamescope
+URL:            https://github.com/Open-Pantheon/hermescope
 Requires:       xorg-x11-server-Xwayland
 Requires:       vulkan-loader
 Requires:       hwdata
