@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   sync:
-    if: github.repository == 'MrOz59/gamescope'
+    if: github.repository == 'Open-Pantheon/hermescope'
     runs-on: ubuntu-latest
     steps:
       - name: Check out the control branch
